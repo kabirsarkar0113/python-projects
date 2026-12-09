@@ -1,0 +1,13 @@
+tuple = ("a","b","c",22.9,45)
+print(tuple)
+tuple1 = (234,4,4234,4,34,7,67645,23)
+print("len of tuple" , len(tuple1))
+print("tuple.count" , tuple1.count(4))
+
+tuple2 = tuple1 + (9,5,)
+print(tuple2)
+print("range 3 to 6", tuple1[3:6])
+print("tuple value for 6th pos", tuple1[0])
+print("reversed tuple", tuple[::-1])
+print("ending position", tuple1[:5])
+print("last value", tuple1[-1])
