@@ -4,37 +4,17 @@ A collection of my Python practice programs, from single-line experiments to sma
 
 ## Getting started
 
-You need Python 3. Almost every script uses only the standard library.
-
-```bash
-git clone https://github.com/kabirsarkar0113/python-projects.git
-cd python-projects
-python3 loops_and_games.py
-```
-
-On Windows, use `python` instead of `python3`.
-
-The exception is `p.py`, which needs two extra packages and downloads a language model the first time it runs:
-
-```bash
-pip install transformers torch
-```
+Open a notebook in VS Code or Jupyter, click a cell and run it. `other.ipynb` includes a model script that needs `pip install transformers torch`.
 
 ## What's inside
 
-Run a file, then type the number of the program you want.
-
-| File | Programs |
+| Notebook | Programs |
 |---|---|
-| `basics.py` | Basics and maths: bitwise_ops, identity, precedence, studentmanager, divisibility, mean, mathmodule, randomfu, python_test, experiment |
-| `conditionals.py` | Conditionals: dailyactivityplanner, homeworkhelper, l6, nested_conditional, swimming |
-| `loops_and_games.py` | Loops, patterns and games: halfpyramid, floyds_triangle, diamondpattern, loopartdesigner, powercalculator, sum_of_numbers, reversednumbers, reversed_sting, homeworkcompleter, tasklist, rockpapersciessors, parkingticket, atmdespenser, billing |
-| `functions.py` | Functions and recursion: artsupplies, lemonadestand, tipper, billseating, recursion, palindrome, pythontest2 |
-| `data_structures.py` | Data structures: lists, lista3, markslist, tuple, tupleact1, setsandarrays, snackcounter, dictionarya1, studentrecordcleaner, studentgradebook, advancedpythonfuncs, advancedpytonfunc, f |
-| `classes.py` | Classes: bus, petprofile |
-| `error_handling.py` | Error handling: exeptiona1, exeptiona2, exeptiona3, shopping |
-| `p.py` | Asks a small language model to explain gravity |
-
-## Originals
-
-Every original script is kept unchanged in `originals/`, including ones with known problems.
+| `basics.ipynb` | Basics and maths: Bitwise ops, identity, precedence, studentmanager, Divisibility, mean, mathmodule, randomfu, Python test, experiment |
+| `conditionals.ipynb` | Conditionals: Dailyactivityplanner, homeworkhelper, l6, nested conditional, swimming, library, membership, grocerycomparison |
+| `loops_and_games.ipynb` | Loops, patterns and games: Halfpyramid, floyds triangle, diamond pattern, diamondpattern, loopartdesigner, loops, powercalculator, sum of numbers, reversednumbers, reversed sting, homeworkcompleter, tasklist, numberguess, numbergs, rockpapersciessors, parkingticket, keywords, atmdespenser, billing |
+| `functions.ipynb` | Functions and recursion: artsupplies, lemonade stand, lemonadestand, lemonade, tipper, billseating, recursion, palindrome, pythontest2 |
+| `data_structures.ipynb` | Data structures: lists, lista3, markslist, tuple, tupleact1, setsandarrays, snackcounter, dictionarya1, studentrecordcleaner, studentgradebook, advancedpythonfuncs, advancedpytonfunc, f |
+| `classes.ipynb` | Classes: bus, petprofile |
+| `error_handling.ipynb` | Error handling: exeptiona1, exeptiona2, exeptiona3, shopping |
+| `other.ipynb` | Other and unfinished: p, massagecompany, main copy, Grocery |
