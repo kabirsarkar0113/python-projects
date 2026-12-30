@@ -9,13 +9,7 @@ You need Python 3. Almost every script uses only the standard library.
 ```bash
 git clone https://github.com/kabirsarkar0113/python-projects.git
 cd python-projects
-python3 atmdespenser.py
-```
-
-Put quotes around file names that contain spaces:
-
-```bash
-python3 "floyds triangle.py"
+python3 loops_and_games.py
 ```
 
 On Windows, use `python` instead of `python3`.
@@ -28,91 +22,15 @@ pip install transformers torch
 
 ## What's inside
 
-### Basics, operators and maths
+Run a file, then type the number of the program you want.
 
-| File | What it does |
+| File | Programs |
 |---|---|
-| `Bitwise ops.py` | Bitwise operators |
-| `identity.py` | `is` and `is not` |
-| `precedence.py` | Operator precedence |
-| `studentmanager.py` | App access checker using membership, identity and bit operators |
-| `Divisibility.py` | Checks whether one number divides another |
-| `mean.py` | Corrects a mean after a wrongly recorded value |
-| `mathmodule.py` | Functions from the `math` module |
-| `randomfu.py` | Random numbers and `math` functions |
-| `Python test.py` | Prints a random number |
-| `experiment.py` | Floating-point addition (`0.1 + 0.2`) |
-
-### Conditionals
-
-| File | What it does |
-|---|---|
-| `Dailyactivityplanner.py` | Plans homework and free time |
-| `homeworkhelper.py` | A casual take on the planner |
-| `l6.py` | School day planner using `and`, `or`, `not` |
-| `nested conditional.py` | Choose a bike or car |
-| `swimming.py` | Pool entry check |
-
-### Loops, patterns and games
-
-| File | What it does |
-|---|---|
-| `Halfpyramid.py` | Half pyramid of stars |
-| `floyds triangle.py` | Floyd's triangle |
-| `diamond pattern.py`, `diamondpattern.py` | Diamond of stars (identical copies) |
-| `loopartdesigner.py` | Star, number and diamond patterns |
-| `loops.py`, `powercalculator.py` | Power calculator |
-| `sum of numbers.py` | Running total from 1 to n |
-| `reversednumbers.py` | Counts down from n |
-| `reversed sting.py` | Reverses a word |
-| `homeworkcompleter.py` | Homework checklist |
-| `tasklist.py` | Chore checklist |
-| `rockpapersciessors.py` | Rock, paper, scissors against the computer |
-| `parkingticket.py` | Pays for a parking ticket with coins |
-| `atmdespenser.py` | Splits a withdrawal into notes |
-| `billing.py` | Grocery billing queue with a category report |
-
-### Functions and recursion
-
-| File | What it does |
-|---|---|
-| `artsupplies.py` | Art supplies receipt |
-| `lemonade stand.py`, `lemonadestand.py` | Lemonade order total |
-| `tipper.py` | Tip calculator |
-| `billseating.py` | Bill with tip, and seating arrangements by recursion |
-| `recursion.py` | Factorials by recursion |
-| `palindrome.py` | Checks whether a tuple is a palindrome |
-| `pythontest2.py` | Four-operation calculator |
-
-### Data structures
-
-| File | What it does |
-|---|---|
-| `lists.py`, `lista3.py`, `markslist.py` | List operations |
-| `tuple.py`, `tupleact1.py` | Tuple operations and a habit tracker |
-| `setsandarrays.py`, `snackcounter.py` | Sets and arrays |
-| `dictionarya1.py`, `studentrecordcleaner.py` | Removing duplicate records from dictionaries |
-| `studentgradebook.py` | Average, best and worst marks |
-| `advancedpythonfuncs.py`, `advancedpytonfunc.py` | Store inventory using comprehensions, `zip` and `map` |
-| `f.py` | Library book availability checker |
-
-### Classes
-
-| File | What it does |
-|---|---|
-| `bus.py` | Inheritance with vehicles and cars |
-| `petprofile.py` | Classes, objects and attributes |
-
-### Error handling
-
-| File | What it does |
-|---|---|
-| `exeptiona1.py`, `exeptiona2.py`, `exeptiona3.py` | `try` and `except` exercises |
-| `shopping.py` | Discount calculator that asks again after bad input |
-
-### Other and unfinished
-
-| File | What it does |
-|---|---|
+| `basics.py` | Basics and maths: bitwise_ops, identity, precedence, studentmanager, divisibility, mean, mathmodule, randomfu, python_test, experiment |
+| `conditionals.py` | Conditionals: dailyactivityplanner, homeworkhelper, l6, nested_conditional, swimming |
+| `loops_and_games.py` | Loops, patterns and games: halfpyramid, floyds_triangle, diamondpattern, loopartdesigner, powercalculator, sum_of_numbers, reversednumbers, reversed_sting, homeworkcompleter, tasklist, rockpapersciessors, parkingticket, atmdespenser, billing |
+| `functions.py` | Functions and recursion: artsupplies, lemonadestand, tipper, billseating, recursion, palindrome, pythontest2 |
+| `data_structures.py` | Data structures: lists, lista3, markslist, tuple, tupleact1, setsandarrays, snackcounter, dictionarya1, studentrecordcleaner, studentgradebook, advancedpythonfuncs, advancedpytonfunc, f |
+| `classes.py` | Classes: bus, petprofile |
+| `error_handling.py` | Error handling: exeptiona1, exeptiona2, exeptiona3, shopping |
 | `p.py` | Asks a small language model to explain gravity |
-| `Grocery.py` | Empty |
