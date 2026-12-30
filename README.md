@@ -4,7 +4,6 @@ A collection of my Python practice programs, from single-line experiments to sma
 
 ## Getting started
 
-Open a notebook in VS Code or Jupyter, click a cell and run it. `other.ipynb` includes a model script that needs `pip install transformers torch`.
 
 ## What's inside
 
@@ -17,4 +16,3 @@ Open a notebook in VS Code or Jupyter, click a cell and run it. `other.ipynb` in
 | `data_structures.ipynb` | Data structures: lists, lista3, markslist, tuple, tupleact1, setsandarrays, snackcounter, dictionarya1, studentrecordcleaner, studentgradebook, advancedpythonfuncs, advancedpytonfunc, f |
 | `classes.ipynb` | Classes: bus, petprofile |
 | `error_handling.ipynb` | Error handling: exeptiona1, exeptiona2, exeptiona3, shopping |
-| `other.ipynb` | Other and unfinished: p, massagecompany, main copy, Grocery |
