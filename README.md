@@ -34,3 +34,7 @@ Run a file, then type the number of the program you want.
 | `classes.py` | Classes: bus, petprofile |
 | `error_handling.py` | Error handling: exeptiona1, exeptiona2, exeptiona3, shopping |
 | `p.py` | Asks a small language model to explain gravity |
+
+## Originals
+
+Every original script is kept unchanged in `originals/`, including ones with known problems.
