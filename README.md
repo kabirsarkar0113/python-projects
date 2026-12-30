@@ -4,6 +4,7 @@ A collection of my Python practice programs, from single-line experiments to sma
 
 ## Getting started
 
+Open a notebook in VS Code or Jupyter, click a cell and run it.
 
 ## What's inside
 
