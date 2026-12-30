@@ -1,6 +1,6 @@
 # Python Projects
 
-A collection of my Python practice programs, from single-line experiments to small interactive tools such as an ATM note dispenser, a grocery billing queue and a number guessing game.
+A collection of my Python practice programs, from single-line experiments to small interactive tools such as an ATM note dispenser and a grocery billing queue.
 
 ## Getting started
 
@@ -50,11 +50,8 @@ pip install transformers torch
 | `Dailyactivityplanner.py` | Plans homework and free time |
 | `homeworkhelper.py` | A casual take on the planner |
 | `l6.py` | School day planner using `and`, `or`, `not` |
-| `library.py` | Fiction or non-fiction menu |
-| `membership.py` | Grades an average mark using `range` |
 | `nested conditional.py` | Choose a bike or car |
 | `swimming.py` | Pool entry check |
-| `grocerycomparison.py` | Compares grocery costs |
 
 ### Loops, patterns and games
 
@@ -70,10 +67,8 @@ pip install transformers torch
 | `reversed sting.py` | Reverses a word |
 | `homeworkcompleter.py` | Homework checklist |
 | `tasklist.py` | Chore checklist |
-| `numberguess.py`, `numbergs.py` | Number guessing game |
 | `rockpapersciessors.py` | Rock, paper, scissors against the computer |
 | `parkingticket.py` | Pays for a parking ticket with coins |
-| `keywords.py` | Vending machine that accepts coins |
 | `atmdespenser.py` | Splits a withdrawal into notes |
 | `billing.py` | Grocery billing queue with a category report |
 
@@ -83,7 +78,6 @@ pip install transformers torch
 |---|---|
 | `artsupplies.py` | Art supplies receipt |
 | `lemonade stand.py`, `lemonadestand.py` | Lemonade order total |
-| `lemonade.py` | Function calls experiment |
 | `tipper.py` | Tip calculator |
 | `billseating.py` | Bill with tip, and seating arrangements by recursion |
 | `recursion.py` | Factorials by recursion |
@@ -121,16 +115,4 @@ pip install transformers torch
 | File | What it does |
 |---|---|
 | `p.py` | Asks a small language model to explain gravity |
-| `massagecompany.py` | Massage payment calculator (unfinished) |
-| `main copy.py` | Harvest earnings calculator (currently broken) |
 | `Grocery.py` | Empty |
-
-## Known issues
-
-- [ ] `numberguess.py`, `numbergs.py`: missing `:` after the `while` condition, and the guess is not saved
-- [ ] `main copy.py`: two lines are jumbled, causing a syntax error
-- [ ] `massagecompany.py`: crashes on the payment line
-- [ ] `membership.py`: some boundary marks get the wrong grade, such as 90 and 100
-- [ ] `library.py`: `fic == 1 or 2` is always true
-- [ ] `grocerycomparison.py`: missing parentheses give the wrong cost per person
-- [ ] `lemonade.py`: prints nothing because `greet()` is never called from outside
